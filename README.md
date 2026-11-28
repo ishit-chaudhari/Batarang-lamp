@@ -7,7 +7,7 @@
 ## Features
 
 - it can change the colour with the help of the remote
-- It's a cool dc project to builder a DC fan
+- It's a cool dc project for a DC fan
 
 ## CAD
 
